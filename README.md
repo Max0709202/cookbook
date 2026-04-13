@@ -1,10 +1,4 @@
-<div align="center">
-  <img src="./assets/tf-cook.png" height = '300px'>
-</div>
-
-
-# [Web page](http://bit.ly/jhkim_tf_cookbook)
-# [Tensorflow 2 Cookbook](https://github.com/taki0112/Tensorflow2-Cookbook)
+# [Tensorflow 2 Cookbook]
 
 ## Contributions
 In now, this repo contains general architectures and functions that are useful for the GAN and classificstion.
@@ -52,7 +46,7 @@ data_A = trainA_iterator.get_next()
 
 logit = network(data_A)
 ```
-* See [this](https://github.com/taki0112/Tensorflow-DatasetAPI) for more information.
+* See [this] for more information.
 
 ## Option
 * `padding='SAME'`
@@ -370,9 +364,4 @@ d_bottleneck_loss = vdb_loss(real_mu, real_logvar, i_c) + vdb_loss(fake_mu, fake
 ### kl-divergence (z ~ N(0, 1))
 ```python
 loss = kl_loss(mean, logvar)
-```
-
----
-
-## Author
-[Junho Kim](http://bit.ly/jhkim_ai)
+``
